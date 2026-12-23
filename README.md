@@ -66,6 +66,13 @@ Errors throw `StickerByVINError` with `.status`, `.code` and `.message`. Keep th
 
 The same key works with the MCP server at `https://stickerbyvin.com/api/v1/mcp` (tools `check_window_sticker`, which is free, and `get_original_sticker`).
 
+## Agentic files
+
+- [agentic.json](https://stickerbyvin.com/agentic.json): structured index of the public docs, OpenAPI files and MCP endpoint.
+- [agentic.txt](https://stickerbyvin.com/agentic.txt): the same index as readable text.
+
+The files follow [Agentic](https://ruagentic.org/), an open file convention for describing websites, APIs and agent connections. [RUAGENTIC](https://ruagentic.com/) is its directory.
+
 ## Prices
 
 Checking a car is free (100 calls a month). For the sticker itself, add $10 or more to a prepaid balance and pay $2 a sticker, or take a plan from $49 a month for 1,000 calls. Both are on your [key page](https://stickerbyvin.com/developers/key). No sticker for a VIN means no charge from the balance.
